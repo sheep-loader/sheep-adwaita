@@ -25,8 +25,8 @@
   <properties>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <maven.compiler.release>8</maven.compiler.release>
-    <!-- Override with -Dsheep.version=0.9.7 after installing the matching sheep-api/sheep-loader artifacts locally. -->
-    <sheep.version>0.9.6</sheep.version>
+    <!-- Override with -Dsheep.version=<version> after installing the matching sheep-api/sheep-loader artifacts locally. -->
+    <sheep.version>0.9.7</sheep.version>
     <gdx.version>1.10.0</gdx.version>
     <junit.version>5.10.2</junit.version>
   </properties>

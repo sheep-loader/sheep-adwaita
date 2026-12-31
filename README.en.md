@@ -99,7 +99,7 @@ The first load never opens any UI automatically and never replaces `MAIN_MENU`.
 ## 3. PC Build and Loading
 
 Requirements: JDK 17+ (compiling to Java 8 bytecode, major version 52), bundled Maven Wrapper (`./mvnw`; system `mvn` also works).
-Compile-time dependencies are `sheep-loader` / `sheep-api` (`provided`; default version `0.9.6`, override with `-Dsheep.version=0.9.7`). If those artifacts are not in the local `~/.m2` repository, install them once from the sibling `sheep-loader` checkout:
+Compile-time dependencies are `sheep-loader` / `sheep-api` (`provided`; default version `0.9.7`, override with `-Dsheep.version=<version>`). If those artifacts are not in the local `~/.m2` repository, install them once from the sibling `sheep-loader` checkout:
 
 ```bash
 cd ~/sheep-loader

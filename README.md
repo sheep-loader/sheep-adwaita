@@ -99,7 +99,7 @@
 ## 3. PC 构建与加载
 
 环境：JDK 17+（编译目标 Java 8，字节码 major 52）、自带 Maven Wrapper（`./mvnw`；也可用系统 `mvn`）。
-编译依赖 `sheep-loader` / `sheep-api`（`provided`，默认版本 `0.9.6`，可用 `-Dsheep.version=0.9.7` 覆盖）。若本机 `~/.m2` 还没有对应版本的构件，先在同级 `sheep-loader` 仓库安装一次：
+编译依赖 `sheep-loader` / `sheep-api`（`provided`，默认版本 `0.9.7`，可用 `-Dsheep.version=<version>` 覆盖）。若本机 `~/.m2` 还没有对应版本的构件，先在同级 `sheep-loader` 仓库安装一次：
 
 ```bash
 cd ~/sheep-loader
