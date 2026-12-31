@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 3,
+  "id": "sheep.theme.adwaita",
+  "version": "1.0.0",
+  "name": "Sheep Adwaita Theme（GTK4 风格）",
+  "description": "GTK4 / libadwaita-inspired shared Scene2D UI theme, reusable component kit and built-in demo for Age of History 3 (PC + Android).",
+  "authors": [
+    "sheep_mc"
+  ],
+  "license": "GPL-3.0-or-later OR Sheep Authorized Closed-Source License",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "sheep.adwaita.SheepAdwaitaMod"
+    ]
+  },
+  "depends": {
+    "sheeploader": ">=0.9.0, <2.0.0",
+    "sheep.api": ">=0.9.0, <2.0.0"
+  }
+}

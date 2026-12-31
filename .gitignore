@@ -1,0 +1,23 @@
+# Build output
+target/
+**/target/
+build/
+dist/
+release/
+*.class
+
+# Logs and IDE / local state
+*.log
+.idea/
+*.iml
+.vscode/
+.sheep/
+.DS_Store
+
+# Never commit game files, packaged mods or other binary artifacts
+*.apk
+*.dex
+*.jar
+*.zip
+aoh3.exe
+aoh3.jar
